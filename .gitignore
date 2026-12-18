@@ -1,0 +1,19 @@
+# Large PDF downloads (anyone can get them with scripts/get_knbs_reports.py)
+data/knbs_reports/
+*.zip
+
+# SokoRadar county price files (not shared publicly)
+data/SokoRadar_County_2006_2024_long.csv
+data/prices_after_2024.csv
+
+# Python and Jupyter clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Secrets and local settings
+.env
+*.toml
+
+# SokoRadar national drivers file (kept private)
+data/national_drivers_2006_2024.csv
